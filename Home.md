@@ -1,1 +1,5 @@
-Welcome to the UGuide wiki!
+## Development
+* [Docker usage](docker)
+
+## Deployment
+* [Server setup](server)
